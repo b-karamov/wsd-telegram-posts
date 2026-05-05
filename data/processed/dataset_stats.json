@@ -1,0 +1,30 @@
+{
+  "documents": 60,
+  "tokens": 5791,
+  "word_like_tokens": 4757,
+  "complex_added_documents": 0,
+  "platforms": {
+    "Telegram": 60
+  },
+  "content_types": {
+    "post": 60
+  },
+  "pos_distribution": {
+    "PROPN": 393,
+    "ADV": 256,
+    "PART": 109,
+    "ADJ": 505,
+    "VERB": 597,
+    "PUNCT": 1009,
+    "PRON": 135,
+    "ADP": 590,
+    "NOUN": 1398,
+    "CCONJ": 220,
+    "DET": 80,
+    "NUM": 168,
+    "X": 229,
+    "SCONJ": 61,
+    "AUX": 16,
+    "SYM": 25
+  }
+}

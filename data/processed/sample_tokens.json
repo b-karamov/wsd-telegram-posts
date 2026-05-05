@@ -1,0 +1,222 @@
+[
+  {
+    "doc_id": "d001",
+    "sent_id": "1",
+    "token_id": "1",
+    "token": "IT",
+    "lemma": "it",
+    "pos": "PROPN",
+    "feats": "Foreign=Yes",
+    "start": "0",
+    "stop": "2"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "1",
+    "token_id": "2",
+    "token": "больше",
+    "lemma": "большой",
+    "pos": "ADV",
+    "feats": "Degree=Cmp",
+    "start": "3",
+    "stop": "9"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "1",
+    "token_id": "3",
+    "token": "не",
+    "lemma": "не",
+    "pos": "PART",
+    "feats": "Polarity=Neg",
+    "start": "10",
+    "stop": "12"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "1",
+    "token_id": "4",
+    "token": "золотая",
+    "lemma": "золотой",
+    "pos": "ADJ",
+    "feats": "Case=Nom|Degree=Pos|Gender=Fem|Number=Sing",
+    "start": "13",
+    "stop": "20"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "1",
+    "token_id": "5",
+    "token": "жила",
+    "lemma": "жить",
+    "pos": "VERB",
+    "feats": "Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act",
+    "start": "21",
+    "stop": "25"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "1",
+    "token_id": "6",
+    "token": "?",
+    "lemma": "?",
+    "pos": "PUNCT",
+    "feats": "_",
+    "start": "25",
+    "stop": "26"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "1",
+    "token": "Разбираемся",
+    "lemma": "разбираться",
+    "pos": "VERB",
+    "feats": "Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Mid",
+    "start": "27",
+    "stop": "38"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "2",
+    "token": ",",
+    "lemma": ",",
+    "pos": "PUNCT",
+    "feats": "_",
+    "start": "38",
+    "stop": "39"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "3",
+    "token": "что",
+    "lemma": "что",
+    "pos": "PRON",
+    "feats": "Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing",
+    "start": "40",
+    "stop": "43"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "4",
+    "token": "происходит",
+    "lemma": "происходить",
+    "pos": "VERB",
+    "feats": "Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act",
+    "start": "44",
+    "stop": "54"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "5",
+    "token": "в",
+    "lemma": "в",
+    "pos": "ADP",
+    "feats": "_",
+    "start": "55",
+    "stop": "56"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "6",
+    "token": "2026-м",
+    "lemma": "2026-м",
+    "pos": "ADJ",
+    "feats": "Case=Loc|Degree=Pos|Gender=Masc|Number=Sing",
+    "start": "57",
+    "stop": "63"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "7",
+    "token": "Сейчас",
+    "lemma": "сейчас",
+    "pos": "ADV",
+    "feats": "Degree=Pos",
+    "start": "64",
+    "stop": "70"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "8",
+    "token": "компании",
+    "lemma": "компания",
+    "pos": "NOUN",
+    "feats": "Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur",
+    "start": "71",
+    "stop": "79"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "9",
+    "token": "режут",
+    "lemma": "резать",
+    "pos": "VERB",
+    "feats": "Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act",
+    "start": "80",
+    "stop": "85"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "10",
+    "token": "бюджеты",
+    "lemma": "бюджет",
+    "pos": "NOUN",
+    "feats": "Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur",
+    "start": "86",
+    "stop": "93"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "11",
+    "token": ",",
+    "lemma": ",",
+    "pos": "PUNCT",
+    "feats": "_",
+    "start": "93",
+    "stop": "94"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "12",
+    "token": "закрывают",
+    "lemma": "закрывать",
+    "pos": "VERB",
+    "feats": "Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act",
+    "start": "95",
+    "stop": "104"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "13",
+    "token": "проекты",
+    "lemma": "проект",
+    "pos": "NOUN",
+    "feats": "Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur",
+    "start": "105",
+    "stop": "112"
+  },
+  {
+    "doc_id": "d001",
+    "sent_id": "2",
+    "token_id": "14",
+    "token": "и",
+    "lemma": "и",
+    "pos": "CCONJ",
+    "feats": "_",
+    "start": "113",
+    "stop": "114"
+  }
+]

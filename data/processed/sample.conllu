@@ -1,0 +1,997 @@
+# doc_id = d001
+# sent_id = 1
+1	IT	it	PROPN	_	Foreign=Yes	_	_	_	_
+2	больше	большой	ADV	_	Degree=Cmp	_	_	_	_
+3	не	не	PART	_	Polarity=Neg	_	_	_	_
+4	золотая	золотой	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	_	_	_	_
+5	жила	жить	VERB	_	Aspect=Imp|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	_	_	_	_
+6	?	?	PUNCT	_	_	_	_	_	_
+
+# doc_id = d001
+# sent_id = 2
+1	Разбираемся	разбираться	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+2	,	,	PUNCT	_	_	_	_	_	_
+3	что	что	PRON	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	_	_	_	_
+4	происходит	происходить	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+5	в	в	ADP	_	_	_	_	_	_
+6	2026-м	2026-м	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	_	_	_	_
+7	Сейчас	сейчас	ADV	_	Degree=Pos	_	_	_	_
+8	компании	компания	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur	_	_	_	_
+9	режут	резать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+10	бюджеты	бюджет	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+11	,	,	PUNCT	_	_	_	_	_	_
+12	закрывают	закрывать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+13	проекты	проект	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+14	и	и	CCONJ	_	_	_	_	_	_
+15	ищут	искать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+16	,	,	PUNCT	_	_	_	_	_	_
+17	как	как	ADV	_	Degree=Pos	_	_	_	_
+18	сделать	сделать	VERB	_	Aspect=Perf|VerbForm=Inf|Voice=Act	_	_	_	_
+19	то	тот	PRON	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	_	_	_	_
+20	же	же	PART	_	_	_	_	_	_
+21	самое	самый	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	_	_	_	_
+22	,	,	PUNCT	_	_	_	_	_	_
+23	но	но	CCONJ	_	_	_	_	_	_
+24	дешевле	дешевый	ADV	_	Degree=Cmp	_	_	_	_
+25	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d001
+# sent_id = 3
+1	Зарплаты	зарплата	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur	_	_	_	_
+2	формально	формально	ADV	_	Degree=Pos	_	_	_	_
+3	растут	расти	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+4	,	,	PUNCT	_	_	_	_	_	_
+5	но	но	CCONJ	_	_	_	_	_	_
+6	из-за	из-за	ADP	_	_	_	_	_	_
+7	инфляции	инфляция	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+8	мы	мы	PRON	_	Case=Nom|Number=Plur|Person=1	_	_	_	_
+9	этого	это	PRON	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+10	не	не	PART	_	Polarity=Neg	_	_	_	_
+11	чувствуем	чувствовать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+12	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d001
+# sent_id = 4
+1	В	в	ADP	_	_	_	_	_	_
+2	этой	этот	DET	_	Case=Loc|Gender=Fem|Number=Sing	_	_	_	_
+3	напряженной	напряженный	ADJ	_	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	_	_	_	_
+4	обстановке	обстановка	NOUN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	_	_	_	_
+5	неожиданно	неожиданно	ADV	_	Degree=Pos	_	_	_	_
+6	хорошо	хорошо	ADV	_	Degree=Pos	_	_	_	_
+7	себя	себя	PRON	_	Case=Acc	_	_	_	_
+8	чувствуют	чувствовать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+9	разработчики	разработчик	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	_	_	_	_
+10	1	1	NUM	_	_	_	_	_	_
+11	С	с	PROPN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+12	.	.	PUNCT	_	_	_	_	_	_
+13	Благодаря	благодаря	ADP	_	_	_	_	_	_
+14	импортозамещению	импортозамещение	NOUN	_	Animacy=Inan|Case=Dat|Gender=Neut|Number=Sing	_	_	_	_
+15	за	за	ADP	_	_	_	_	_	_
+16	этих	этот	DET	_	Animacy=Inan|Case=Acc|Number=Plur	_	_	_	_
+17	специалистов	специалист	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+18	держатся	держаться	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+19	очень	очень	ADV	_	Degree=Pos	_	_	_	_
+20	крепко	крепко	ADV	_	Degree=Pos	_	_	_	_
+21	,	,	PUNCT	_	_	_	_	_	_
+22	платят	платить	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+23	им	они	PRON	_	Case=Dat|Number=Plur|Person=3	_	_	_	_
+24	хорошо	хорошо	ADV	_	Degree=Pos	_	_	_	_
+25	,	,	PUNCT	_	_	_	_	_	_
+26	надбавки	надбавка	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Plur	_	_	_	_
+27	они	они	PRON	_	Case=Nom|Number=Plur|Person=3	_	_	_	_
+28	тоже	тоже	ADV	_	Degree=Pos	_	_	_	_
+29	получают	получать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+30	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d001
+# sent_id = 5
+1	Сокращают	сокращать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+2	при	при	ADP	_	_	_	_	_	_
+3	этом	это	PRON	_	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	_	_	_	_
+4	тех	тот	DET	_	Case=Gen|Number=Plur	_	_	_	_
+5	,	,	PUNCT	_	_	_	_	_	_
+6	чьи	чей	DET	_	Case=Nom|Number=Plur	_	_	_	_
+7	проекты	проект	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	_	_	_	_
+8	хоть	хоть	ADV	_	Degree=Pos	_	_	_	_
+9	и	и	PART	_	_	_	_	_	_
+10	интересные	интересный	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	_	_	_	_
+11	,	,	PUNCT	_	_	_	_	_	_
+12	но	но	CCONJ	_	_	_	_	_	_
+13	не	не	PART	_	Polarity=Neg	_	_	_	_
+14	обязательные	обязательный	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	_	_	_	_
+15	для	для	ADP	_	_	_	_	_	_
+16	компании	компания	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+17	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d001
+# sent_id = 6
+1	Рынок	рынок	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+2	нормализуется	нормализоваться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+3	,	,	PUNCT	_	_	_	_	_	_
+4	но	но	CCONJ	_	_	_	_	_	_
+5	обезопасить	обезопасить	VERB	_	Aspect=Perf|VerbForm=Inf|Voice=Act	_	_	_	_
+6	себя	себя	PRON	_	Case=Acc	_	_	_	_
+7	можно	можно	ADV	_	Degree=Pos	_	_	_	_
+8	уже	уже	ADV	_	Degree=Pos	_	_	_	_
+9	сейчас	сейчас	ADV	_	Degree=Pos	_	_	_	_
+10	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d001
+# sent_id = 7
+1	Читать	читать	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	_
+2	дальше	далекий	ADV	_	Degree=Cmp	_	_	_	_
+3	:	:	PUNCT	_	_	_	_	_	_
+4	Читайте	читайте	PROPN	_	Animacy=Inan|Case=Dat|Gender=Fem|Number=Sing	_	_	_	_
+5	также	также	ADV	_	Degree=Pos	_	_	_	_
+6	в	в	ADP	_	_	_	_	_	_
+7	VK	vk	PROPN	_	Foreign=Yes	_	_	_	_
+8	,	,	PUNCT	_	_	_	_	_	_
+9	Max	max	PROPN	_	Foreign=Yes	_	_	_	_
+10	и	и	CCONJ	_	_	_	_	_	_
+11	Дзен	дзен	PROPN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+
+# doc_id = d002
+# sent_id = 1
+1	Как	как	ADV	_	Degree=Pos	_	_	_	_
+2	решить	решить	VERB	_	Aspect=Perf|VerbForm=Inf|Voice=Act	_	_	_	_
+3	задачу	задача	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	_	_	_	_
+4	охраны	охрана	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+5	промышленных	промышленный	ADJ	_	Case=Gen|Degree=Pos|Number=Plur	_	_	_	_
+6	объектов	объект	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	_	_	_	_
+7	Проинспектировать	проинспектировать	VERB	_	Aspect=Perf|VerbForm=Inf|Voice=Act	_	_	_	_
+8	НПЗ	нпз	PROPN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+9	с	с	ADP	_	_	_	_	_	_
+10	десятками	десяток	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	_	_	_	_
+11	корпусов	корпус	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	_	_	_	_
+12	или	или	CCONJ	_	_	_	_	_	_
+13	организовать	организовать	VERB	_	Aspect=Perf|VerbForm=Inf|Voice=Act	_	_	_	_
+14	охрану	охрана	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	_	_	_	_
+15	трубопровода	трубопровод	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	_	_	_	_
+16	на	на	ADP	_	_	_	_	_	_
+17	400	400	NUM	_	_	_	_	_	_
+18	км	км	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	_	_	_	_
+19	—	—	PUNCT	_	_	_	_	_	_
+20	задача	задача	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+21	не	не	PART	_	Polarity=Neg	_	_	_	_
+22	из	из	ADP	_	_	_	_	_	_
+23	простых	простой	ADJ	_	Case=Gen|Degree=Pos|Number=Plur	_	_	_	_
+24	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d002
+# sent_id = 2
+1	Камеры	камера	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+2	не	не	PART	_	Polarity=Neg	_	_	_	_
+3	заглянут	заглянуть	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+4	за	за	ADP	_	_	_	_	_	_
+5	угол	угол	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	_	_	_	_
+6	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d002
+# sent_id = 3
+1	Дрон	дрон	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+2	через	через	ADP	_	_	_	_	_	_
+3	30–40	30–40	NUM	_	_	_	_	_	_
+4	минут	минута	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	_	_	_	_
+5	работы	работа	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+6	придется	прийтись	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Mid	_	_	_	_
+7	зарядать	зарядать	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	_
+8	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d002
+# sent_id = 4
+1	Охранник	охранник	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+2	—	—	PUNCT	_	_	_	_	_	_
+3	дорого	дорого	ADV	_	Degree=Pos	_	_	_	_
+4	,	,	PUNCT	_	_	_	_	_	_
+5	медленно	медленно	ADV	_	Degree=Pos	_	_	_	_
+6	,	,	PUNCT	_	_	_	_	_	_
+7	небезопасно	небезопасный	ADJ	_	Degree=Pos|Gender=Neut|Number=Sing|Variant=Short	_	_	_	_
+8	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d002
+# sent_id = 5
+1	Остается	оставаться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+2	робособака	робособак	ADJ	_	Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	_	_	_	_
+3	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d002
+# sent_id = 6
+1	Они	они	PRON	_	Case=Nom|Number=Plur|Person=3	_	_	_	_
+2	уже	уже	ADV	_	Degree=Pos	_	_	_	_
+3	вышли	выйти	VERB	_	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	_	_	_	_
+4	за	за	ADP	_	_	_	_	_	_
+5	пределы	предел	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+6	мемных	мемный	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	_	_	_	_
+7	видео	видео	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+8	от	от	ADP	_	_	_	_	_	_
+9	Boston	boston	X	_	Foreign=Yes	_	_	_	_
+10	Dynamics	dynamics	X	_	Foreign=Yes	_	_	_	_
+11	,	,	PUNCT	_	_	_	_	_	_
+12	и	и	CCONJ	_	_	_	_	_	_
+13	сейчас	сейчас	ADV	_	Degree=Pos	_	_	_	_
+14	активно	активно	ADV	_	Degree=Pos	_	_	_	_
+15	используются	использоваться	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	_	_	_	_
+16	в	в	ADP	_	_	_	_	_	_
+17	кейсах	кейс	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	_	_	_	_
+18	,	,	PUNCT	_	_	_	_	_	_
+19	вроде	вроде	ADP	_	_	_	_	_	_
+20	охраны	охрана	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+21	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d002
+# sent_id = 7
+1	Как	как	ADV	_	Degree=Pos	_	_	_	_
+2	они	они	PRON	_	Case=Nom|Number=Plur|Person=3	_	_	_	_
+3	устроены	устроить	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	_	_	_	_
+4	технически	технически	ADV	_	Degree=Pos	_	_	_	_
+5	—	—	PUNCT	_	_	_	_	_	_
+6	можете	мочь	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+7	узнать	узнать	VERB	_	Aspect=Perf|VerbForm=Inf|Voice=Act	_	_	_	_
+8	в	в	ADP	_	_	_	_	_	_
+9	материале	материал	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	_	_	_	_
+10	на	на	ADP	_	_	_	_	_	_
+11	нашем	наш	DET	_	Case=Loc|Gender=Masc|Number=Sing	_	_	_	_
+12	сайте	сайт	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	_	_	_	_
+13	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d002
+# sent_id = 8
+1	Внутри	внутри	ADV	_	Degree=Pos	_	_	_	_
+2	:	:	PUNCT	_	_	_	_	_	_
+3	—	—	PUNCT	_	_	_	_	_	_
+4	как	как	ADV	_	Degree=Pos	_	_	_	_
+5	устроено	устроить	VERB	_	Aspect=Perf|Gender=Neut|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	_	_	_	_
+6	ядро	ядро	NOUN	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	_	_	_	_
+7	и	и	CCONJ	_	_	_	_	_	_
+8	почему	почему	ADV	_	Degree=Pos	_	_	_	_
+9	к	к	ADP	_	_	_	_	_	_
+10	нему	он	PRON	_	Case=Dat|Gender=Masc|Number=Sing|Person=3	_	_	_	_
+11	нет	нет	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+12	прямого	прямой	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	_	_	_	_
+13	доступа	доступ	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	_	_	_	_
+14	—	—	PUNCT	_	_	_	_	_	_
+15	почему	почему	ADV	_	Degree=Pos	_	_	_	_
+16	к	к	ADP	_	_	_	_	_	_
+17	лидару	лидар	NOUN	_	Animacy=Anim|Case=Dat|Gender=Masc|Number=Plur	_	_	_	_
+18	обязательно	обязательно	ADV	_	Degree=Pos	_	_	_	_
+19	добавляют	добавлять	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+20	сонар	сонар	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	_	_	_	_
+21	и	и	CCONJ	_	_	_	_	_	_
+22	радар	радар	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+23	—	—	PUNCT	_	_	_	_	_	_
+24	как	как	ADV	_	Degree=Pos	_	_	_	_
+25	работает	работать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+26	рой	рой	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+27	в	в	ADP	_	_	_	_	_	_
+28	mesh-сети	mesh-сети	X	_	Foreign=Yes	_	_	_	_
+29	без	без	ADP	_	_	_	_	_	_
+30	GPS	gps	PROPN	_	Foreign=Yes	_	_	_	_
+31	—	—	PUNCT	_	_	_	_	_	_
+32	где	где	ADV	_	Degree=Pos	_	_	_	_
+33	робот	робот	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+34	ломается	ломаться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+35	(	(	PUNCT	_	_	_	_	_	_
+36	метель	метель	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+37	,	,	PUNCT	_	_	_	_	_	_
+38	стройка	стройка	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+39	,	,	PUNCT	_	_	_	_	_	_
+40	полиэтиленовая	полиэтиленовый	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	_	_	_	_
+41	пленка	пленка	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+42	)	)	PUNCT	_	_	_	_	_	_
+43	Спойлер	спойлер	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+44	:	:	PUNCT	_	_	_	_	_	_
+45	экосистема	экосистема	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+46	пока	пока	ADV	_	Degree=Pos	_	_	_	_
+47	сырая	сырой	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	_	_	_	_
+48	,	,	PUNCT	_	_	_	_	_	_
+49	стандартов	стандарт	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	_	_	_	_
+50	нет	нет	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+51	,	,	PUNCT	_	_	_	_	_	_
+52	собрать	собрать	VERB	_	Aspect=Perf|VerbForm=Inf|Voice=Act	_	_	_	_
+53	самому	сам	ADJ	_	Case=Dat|Degree=Pos|Gender=Masc|Number=Sing	_	_	_	_
+54	нельзя	нельзя	ADV	_	Degree=Pos	_	_	_	_
+55	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d002
+# sent_id = 9
+1	Но	но	CCONJ	_	_	_	_	_	_
+2	альтернативы	альтернатива	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+3	для	для	ADP	_	_	_	_	_	_
+4	сложного	сложный	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	_	_	_	_
+5	рельефа	рельеф	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	_	_	_	_
+6	и	и	CCONJ	_	_	_	_	_	_
+7	помещений	помещение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	_	_	_	_
+8	—	—	PUNCT	_	_	_	_	_	_
+9	нет	нет	PART	_	_	_	_	_	_
+10	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d002
+# sent_id = 10
+1	Читайте	читайте	PROPN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	_	_	_	_
+2	также	также	ADV	_	Degree=Pos	_	_	_	_
+3	в	в	ADP	_	_	_	_	_	_
+4	VK	vk	PROPN	_	Foreign=Yes	_	_	_	_
+5	,	,	PUNCT	_	_	_	_	_	_
+6	Max	max	PROPN	_	Foreign=Yes	_	_	_	_
+7	и	и	CCONJ	_	_	_	_	_	_
+8	Дзен	дзен	PROPN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+
+# doc_id = d003
+# sent_id = 1
+1	В	в	ADP	_	_	_	_	_	_
+2	терминале	терминал	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	_	_	_	_
+3	всего	всего	PART	_	_	_	_	_	_
+4	33	33	NUM	_	_	_	_	_	_
+5	Ctrl-шортката	ctrl-шорткат	PROPN	_	Foreign=Yes	_	_	_	_
+6	—	—	PUNCT	_	_	_	_	_	_
+7	и	и	CCONJ	_	_	_	_	_	_
+8	это	это	PRON	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	_	_	_	_
+9	не	не	PART	_	Polarity=Neg	_	_	_	_
+10	случайность	случайность	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+11	Замечали	замечать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	_	_	_	_
+12	,	,	PUNCT	_	_	_	_	_	_
+13	что	что	SCONJ	_	_	_	_	_	_
+14	Ctrl-1	ctrl-1	PROPN	_	Foreign=Yes	_	_	_	_
+15	ничего	ничто	PRON	_	Case=Gen	_	_	_	_
+16	не	не	PART	_	Polarity=Neg	_	_	_	_
+17	делает	делать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+18	,	,	PUNCT	_	_	_	_	_	_
+19	а	а	CCONJ	_	_	_	_	_	_
+20	Ctrl-A	ctrl-a	PROPN	_	Foreign=Yes	_	_	_	_
+21	работает	работать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+22	?	?	PUNCT	_	_	_	_	_	_
+
+# doc_id = d003
+# sent_id = 2
+1	ASCII	ascii	PROPN	_	Foreign=Yes	_	_	_	_
+2	физически	физически	ADV	_	Degree=Pos	_	_	_	_
+3	дает	давать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+4	только	только	PART	_	_	_	_	_	_
+5	33	33	NUM	_	_	_	_	_	_
+6	control-кода	control-кода	X	_	Foreign=Yes	_	_	_	_
+7	—	—	PUNCT	_	_	_	_	_	_
+8	остальные	остальной	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	_	_	_	_
+9	комбинации	комбинация	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Plur	_	_	_	_
+10	терминал	терминал	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+11	либо	либо	CCONJ	_	_	_	_	_	_
+12	игнорирует	игнорировать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+13	,	,	PUNCT	_	_	_	_	_	_
+14	либо	либо	CCONJ	_	_	_	_	_	_
+15	превращает	превращать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+16	в	в	ADP	_	_	_	_	_	_
+17	ANSI	ansi	PROPN	_	Foreign=Yes	_	_	_	_
+18	escape-последовательность	escape-последовательность	X	_	Foreign=Yes	_	_	_	_
+19	(	(	PUNCT	_	_	_	_	_	_
+20	управляющие	управлять	VERB	_	Aspect=Imp|Case=Nom|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	_	_	_	_
+21	символы	символ	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	_	_	_	_
+22	для	для	ADP	_	_	_	_	_	_
+23	цвета	цвет	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	_	_	_	_
+24	и	и	CCONJ	_	_	_	_	_	_
+25	позиционирования	позиционирование	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+26	курсора	курсор	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	_	_	_	_
+27	)	)	PUNCT	_	_	_	_	_	_
+28	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d003
+# sent_id = 3
+1	Julia	julia	PROPN	_	Foreign=Yes	_	_	_	_
+2	Evans	evans	PROPN	_	Foreign=Yes	_	_	_	_
+3	разобрала	разобрать	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	_	_	_	_
+4	всю	весь	DET	_	Case=Acc|Gender=Fem|Number=Sing	_	_	_	_
+5	таблицу	таблица	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	_	_	_	_
+6	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d003
+# sent_id = 4
+1	Ctrl-M	ctrl-m	PROPN	_	Foreign=Yes	_	_	_	_
+2	и	и	CCONJ	_	_	_	_	_	_
+3	Enter	enter	PROPN	_	Foreign=Yes	_	_	_	_
+4	—	—	PUNCT	_	_	_	_	_	_
+5	буквально	буквально	ADV	_	Degree=Pos	_	_	_	_
+6	один	один	NUM	_	Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+7	байт	байт	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+8	(	(	PUNCT	_	_	_	_	_	_
+9	код	код	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+10	13	13	NUM	_	_	_	_	_	_
+11	)	)	PUNCT	_	_	_	_	_	_
+12	,	,	PUNCT	_	_	_	_	_	_
+13	исторически	исторически	ADV	_	Degree=Pos	_	_	_	_
+14	так	так	ADV	_	Degree=Pos	_	_	_	_
+15	сложилось	сложиться	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	_	_	_	_
+16	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d003
+# sent_id = 5
+1	Ctrl-коды	ctrl-коды	X	_	Foreign=Yes	_	_	_	_
+2	обрабатываются	обрабатываться	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	_	_	_	_
+3	на	на	ADP	_	_	_	_	_	_
+4	трех	три	NUM	_	Case=Loc	_	_	_	_
+5	уровнях	уровень	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	_	_	_	_
+6	:	:	PUNCT	_	_	_	_	_	_
+7	одни	один	DET	_	Case=Nom|Degree=Pos|Number=Plur	_	_	_	_
+8	забирает	забирать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+9	ОС	оса	PROPN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Plur	_	_	_	_
+10	,	,	PUNCT	_	_	_	_	_	_
+11	другие	другой	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	_	_	_	_
+12	—	—	PUNCT	_	_	_	_	_	_
+13	bash	bash	X	_	Foreign=Yes	_	_	_	_
+14	или	или	CCONJ	_	_	_	_	_	_
+15	readline	readline	X	_	Foreign=Yes	_	_	_	_
+16	(	(	PUNCT	_	_	_	_	_	_
+17	библиотека	библиотека	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+18	редактирования	редактирование	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+19	командной	командный	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	_	_	_	_
+20	строки	строка	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+21	)	)	PUNCT	_	_	_	_	_	_
+22	,	,	PUNCT	_	_	_	_	_	_
+23	третьи	третий	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	_	_	_	_
+24	добираются	добираться	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+25	до	до	ADP	_	_	_	_	_	_
+26	приложения	приложение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+27	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d003
+# sent_id = 6
+1	Отсюда	отсюда	ADV	_	Degree=Pos	_	_	_	_
+2	конфликты	конфликт	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	_	_	_	_
+3	:	:	PUNCT	_	_	_	_	_	_
+4	Ctrl-S	ctrl-s	PROPN	_	Foreign=Yes	_	_	_	_
+5	«	«	PUNCT	_	_	_	_	_	_
+6	зависает	зависать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	_	_	_	_
+7	»	»	PUNCT	_	_	_	_	_	_
+8	терминал	терминал	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	_	_	_	_
+9	из-за	из-за	ADP	_	_	_	_	_	_
+10	поведения	поведение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+11	ОС	ос	PROPN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+12	,	,	PUNCT	_	_	_	_	_	_
+13	унаследованного	унаследовать	VERB	_	Aspect=Perf|Tense=Past|VerbForm=Conv|Voice=Mid	_	_	_	_
+14	из	из	ADP	_	_	_	_	_	_
+15	эпохи	эпоха	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+16	аппаратного	аппаратный	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	_	_	_	_
+17	управления	управление	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+18	потоком	поток	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	_	_	_	_
+19	данных	данные	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	_	_	_	_
+20	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d003
+# sent_id = 7
+1	Большинство	большинство	NOUN	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	_	_	_	_
+2	нажимали	нажимать	VERB	_	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Mid	_	_	_	_
+3	эти	этот	DET	_	Case=Nom|Number=Plur	_	_	_	_
+4	комбинации	комбинация	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur	_	_	_	_
+5	годами	год	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	_	_	_	_
+6	,	,	PUNCT	_	_	_	_	_	_
+7	не	не	PART	_	Polarity=Neg	_	_	_	_
+8	задаваясь	задаваясь	ADJ	_	Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	_	_	_	_
+9	вопросом	вопрос	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	_	_	_	_
+10	«	«	PUNCT	_	_	_	_	_	_
+11	почему	почему	ADV	_	Degree=Pos	_	_	_	_
+12	»	»	PUNCT	_	_	_	_	_	_
+13	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d003
+# sent_id = 8
+1	Теперь	теперь	ADV	_	Degree=Pos	_	_	_	_
+2	есть	быть	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+3	разбор	разбор	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+4	целиком	целиком	ADV	_	Degree=Pos	_	_	_	_
+5	на	на	ADP	_	_	_	_	_	_
+6	Tproger	tproger	PROPN	_	Foreign=Yes	_	_	_	_
+7	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d003
+# sent_id = 9
+1	Читайте	читайте	PROPN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	_	_	_	_
+2	также	также	ADV	_	Degree=Pos	_	_	_	_
+3	в	в	ADP	_	_	_	_	_	_
+4	VK	vk	PROPN	_	Foreign=Yes	_	_	_	_
+5	,	,	PUNCT	_	_	_	_	_	_
+6	Max	max	PROPN	_	Foreign=Yes	_	_	_	_
+7	и	и	CCONJ	_	_	_	_	_	_
+8	Дзен	дзен	PROPN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+
+# doc_id = d004
+# sent_id = 1
+1	600	600	NUM	_	_	_	_	_	_
+2	признаков	признак	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	_	_	_	_
+3	подделки	подделка	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+4	:	:	PUNCT	_	_	_	_	_	_
+5	новая	новый	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	_	_	_	_
+6	версия	версия	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+7	«	«	PUNCT	_	_	_	_	_	_
+8	Шерлок	шерлок	PROPN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	_	_	_	_
+9	3	3	NUM	_	_	_	_	_	_
+10	о	о	ADP	_	_	_	_	_	_
+11	»	»	PUNCT	_	_	_	_	_	_
+12	против	против	ADP	_	_	_	_	_	_
+13	дипфейков	дипфейк	ADJ	_	Case=Gen|Degree=Pos|Number=Plur	_	_	_	_
+14	документов	документ	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	_	_	_	_
+15	Атаки	атака	PROPN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+16	стали	стать	VERB	_	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	_	_	_	_
+17	дешевыми	дешевый	ADJ	_	Case=Ins|Degree=Pos|Number=Plur	_	_	_	_
+18	,	,	PUNCT	_	_	_	_	_	_
+19	быстрыми	быстрый	ADJ	_	Case=Ins|Degree=Pos|Number=Plur	_	_	_	_
+20	и	и	CCONJ	_	_	_	_	_	_
+21	полностью	полностью	ADV	_	Degree=Pos	_	_	_	_
+22	автоматическими	автоматический	ADJ	_	Case=Ins|Degree=Pos|Number=Plur	_	_	_	_
+23	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d004
+# sent_id = 2
+1	Дипфейк	дипфейк	PROPN	_	Animacy=Anim|Case=Ins|Gender=Masc|Number=Sing	_	_	_	_
+2	паспорта	паспорт	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	_	_	_	_
+3	сегодня	сегодня	ADV	_	Degree=Pos	_	_	_	_
+4	стоит	стоить	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+5	ровно	ровно	ADV	_	Degree=Pos	_	_	_	_
+6	столько	столько	ADV	_	Degree=Pos	_	_	_	_
+7	,	,	PUNCT	_	_	_	_	_	_
+8	сколько	сколько	SCONJ	_	_	_	_	_	_
+9	подписка	подписка	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+10	на	на	ADP	_	_	_	_	_	_
+11	генеративную	генеративный	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	_	_	_	_
+12	модель	модель	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	_	_	_	_
+13	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d004
+# sent_id = 3
+1	Борьба	борьба	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+2	с	с	ADP	_	_	_	_	_	_
+3	ними	они	PRON	_	Case=Ins|Number=Plur|Person=3	_	_	_	_
+4	становится	становиться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+5	все	все	PART	_	_	_	_	_	_
+6	изощреннее	изощренный	ADV	_	Degree=Pos	_	_	_	_
+7	:	:	PUNCT	_	_	_	_	_	_
+8	семантические	семантический	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	_	_	_	_
+9	методы	метод	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+10	против	против	ADP	_	_	_	_	_	_
+11	современных	современный	ADJ	_	Case=Gen|Degree=Pos|Number=Plur	_	_	_	_
+12	генеративных	генеративный	ADJ	_	Case=Gen|Degree=Pos|Number=Plur	_	_	_	_
+13	моделей	модель	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	_	_	_	_
+14	часто	часто	ADV	_	Degree=Pos	_	_	_	_
+15	бессильны	бессильный	ADJ	_	Degree=Pos|Number=Plur|Variant=Short	_	_	_	_
+16	,	,	PUNCT	_	_	_	_	_	_
+17	приходится	приходиться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+18	искать	искать	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	_
+19	другие	другой	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Number=Plur	_	_	_	_
+20	решения	решение	NOUN	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Plur	_	_	_	_
+21	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d004
+# sent_id = 4
+1	Новый	новый	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	_	_	_	_
+2	«	«	PUNCT	_	_	_	_	_	_
+3	Шерлок	шерлок	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+4	3	3	NUM	_	_	_	_	_	_
+5	о	о	ADP	_	_	_	_	_	_
+6	»	»	PUNCT	_	_	_	_	_	_
+7	ищет	искать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+8	низкоуровневые	низкоуровневый	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Number=Plur	_	_	_	_
+9	паттерны	паттерн	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+10	и	и	CCONJ	_	_	_	_	_	_
+11	статистические	статистический	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Number=Plur	_	_	_	_
+12	аномалии	аномалия	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Plur	_	_	_	_
+13	в	в	ADP	_	_	_	_	_	_
+14	микрофрагментах	микрофрагмент	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Number=Plur	_	_	_	_
+15	изображения	изображение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+16	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d004
+# sent_id = 5
+1	Что	что	PRON	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	_	_	_	_
+2	умеет	уметь	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+3	:	:	PUNCT	_	_	_	_	_	_
+4	—	—	PUNCT	_	_	_	_	_	_
+5	находить	находить	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	_
+6	коллажи	коллаж	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+7	и	и	CCONJ	_	_	_	_	_	_
+8	вставку	вставка	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+9	отдельных	отдельный	ADJ	_	Case=Gen|Degree=Pos|Number=Plur	_	_	_	_
+10	символов	символ	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	_	_	_	_
+11	—	—	PUNCT	_	_	_	_	_	_
+12	анализировать	анализировать	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	_
+13	голограммы	голограмма	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+14	,	,	PUNCT	_	_	_	_	_	_
+15	NFC-чип	nfc-чип	PROPN	_	Foreign=Yes	_	_	_	_
+16	,	,	PUNCT	_	_	_	_	_	_
+17	метаданные	метаданные	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+18	—	—	PUNCT	_	_	_	_	_	_
+19	сверять	сверять	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	_
+20	лица	лицо	NOUN	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Plur	_	_	_	_
+21	без	без	ADP	_	_	_	_	_	_
+22	биометрии	биометрия	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+23	—	—	PUNCT	_	_	_	_	_	_
+24	сигнализировать	сигнализировать	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	_
+25	при	при	ADP	_	_	_	_	_	_
+26	перекрытии	перекрытие	NOUN	_	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	_	_	_	_
+27	данных	данные	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	_	_	_	_
+28	на	на	ADP	_	_	_	_	_	_
+29	документе	документ	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	_	_	_	_
+30	Благодаря	благодаря	ADP	_	_	_	_	_	_
+31	им	они	PRON	_	Case=Dat|Number=Plur|Person=3	_	_	_	_
+32	за	за	ADP	_	_	_	_	_	_
+33	год	год	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	_	_	_	_
+34	использования	использование	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+35	удалось	удаться	VERB	_	Aspect=Perf|Gender=Neut|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Mid	_	_	_	_
+36	предотвратить	предотвратить	VERB	_	Aspect=Perf|VerbForm=Inf|Voice=Act	_	_	_	_
+37	больше	больше	NUM	_	Degree=Cmp	_	_	_	_
+38	10	10	NUM	_	_	_	_	_	_
+39	000	000	NUM	_	_	_	_	_	_
+40	попыток	попытка	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	_	_	_	_
+41	взять	взять	VERB	_	Aspect=Perf|VerbForm=Inf|Voice=Act	_	_	_	_
+42	заем	заем	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	_	_	_	_
+43	по	по	ADP	_	_	_	_	_	_
+44	чужим	чужой	ADJ	_	Case=Dat|Degree=Pos|Number=Plur	_	_	_	_
+45	паспортам	паспорт	NOUN	_	Animacy=Inan|Case=Dat|Gender=Masc|Number=Plur	_	_	_	_
+46	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d004
+# sent_id = 6
+1	Делимся	делиться	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+2	инфо	инфо	X	_	Foreign=Yes	_	_	_	_
+3	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d004
+# sent_id = 7
+1	Читайте	читайте	PROPN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	_	_	_	_
+2	также	также	ADV	_	Degree=Pos	_	_	_	_
+3	в	в	ADP	_	_	_	_	_	_
+4	VK	vk	PROPN	_	Foreign=Yes	_	_	_	_
+5	,	,	PUNCT	_	_	_	_	_	_
+6	Max	max	PROPN	_	Foreign=Yes	_	_	_	_
+7	и	и	CCONJ	_	_	_	_	_	_
+8	Дзен	дзен	PROPN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+
+# doc_id = d005
+# sent_id = 1
+1	ИИ-агенты	ии-агент	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+2	и	и	CCONJ	_	_	_	_	_	_
+3	новая	новый	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	_	_	_	_
+4	эра	эра	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+5	облаков	облако	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Plur	_	_	_	_
+6	:	:	PUNCT	_	_	_	_	_	_
+7	главные	главный	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	_	_	_	_
+8	анонсы	анонс	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+9	GoCloud	gocloud	PROPN	_	Foreign=Yes	_	_	_	_
+10	2026	2026	NUM	_	_	_	_	_	_
+11	На	на	ADP	_	_	_	_	_	_
+12	конференции	конференция	NOUN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	_	_	_	_
+13	GoCloud	gocloud	PROPN	_	Foreign=Yes	_	_	_	_
+14	2026	2026	NUM	_	_	_	_	_	_
+15	компания	компания	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+16	Cloud	cloud	X	_	Foreign=Yes	_	_	_	_
+17	.	.	PUNCT	_	_	_	_	_	_
+18	ru	ru	X	_	Foreign=Yes	_	_	_	_
+19	представила	представить	VERB	_	Aspect=Perf|Gender=Fem|Mood=Ind|Number=Sing|Tense=Past|VerbForm=Fin|Voice=Act	_	_	_	_
+20	стратегические	стратегический	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Number=Plur	_	_	_	_
+21	продукты	продукт	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+22	для	для	ADP	_	_	_	_	_	_
+23	работы	работа	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+24	с	с	ADP	_	_	_	_	_	_
+25	генеративным	генеративный	NOUN	_	Animacy=Inan|Case=Ins|Gender=Fem|Number=Sing	_	_	_	_
+26	ИИ	ия	PROPN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+27	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d005
+# sent_id = 2
+1	Среди	среди	ADP	_	_	_	_	_	_
+2	ключевых	ключевой	ADJ	_	Case=Gen|Degree=Pos|Number=Plur	_	_	_	_
+3	анонсов	анонс	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	_	_	_	_
+4	—	—	PUNCT	_	_	_	_	_	_
+5	выделение	выделение	NOUN	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	_	_	_	_
+6	AI-инфраструктуры	ai-инфраструктура	PROPN	_	Foreign=Yes	_	_	_	_
+7	в	в	ADP	_	_	_	_	_	_
+8	отдельное	отдельный	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	_	_	_	_
+9	направление	направление	NOUN	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	_	_	_	_
+10	Neocloud	neocloud	PROPN	_	Foreign=Yes	_	_	_	_
+11	,	,	PUNCT	_	_	_	_	_	_
+12	управляемый	управляемый	VERB	_	Aspect=Imp|Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Pass	_	_	_	_
+13	сервис	сервис	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+14	для	для	ADP	_	_	_	_	_	_
+15	OpenClaw-агентов	openclaw-агент	PROPN	_	Foreign=Yes	_	_	_	_
+16	EvoClaw	evoclaw	X	_	Foreign=Yes	_	_	_	_
+17	,	,	PUNCT	_	_	_	_	_	_
+18	low-code	low-code	X	_	Foreign=Yes	_	_	_	_
+19	оркестратор	оркестратор	X	_	Foreign=Yes	_	_	_	_
+20	AI	ai	X	_	Foreign=Yes	_	_	_	_
+21	Workflows	workflows	X	_	Foreign=Yes	_	_	_	_
+22	,	,	PUNCT	_	_	_	_	_	_
+23	а	а	CCONJ	_	_	_	_	_	_
+24	также	также	ADV	_	Degree=Pos	_	_	_	_
+25	решения	решение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+26	для	для	ADP	_	_	_	_	_	_
+27	безопасности	безопасность	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+28	LLM	llm	PROPN	_	Foreign=Yes	_	_	_	_
+29	—	—	PUNCT	_	_	_	_	_	_
+30	Guardrails	guardrails	X	_	Foreign=Yes	_	_	_	_
+31	Filter	filter	X	_	Foreign=Yes	_	_	_	_
+32	и	и	CCONJ	_	_	_	_	_	_
+33	Evolution	evolution	X	_	Foreign=Yes	_	_	_	_
+34	Container	container	X	_	Foreign=Yes	_	_	_	_
+35	Security	security	X	_	Foreign=Yes	_	_	_	_
+36	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d005
+# sent_id = 3
+1	Такие	такой	DET	_	Case=Nom|Number=Plur	_	_	_	_
+2	конференции	конференция	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur	_	_	_	_
+3	всегда	всегда	ADV	_	Degree=Pos	_	_	_	_
+4	возможность	возможность	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+5	узнать	узнать	VERB	_	Aspect=Perf|VerbForm=Inf|Voice=Act	_	_	_	_
+6	,	,	PUNCT	_	_	_	_	_	_
+7	на	на	ADP	_	_	_	_	_	_
+8	какой	какой	DET	_	Case=Loc|Gender=Fem|Number=Sing	_	_	_	_
+9	стадии	стадия	NOUN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	_	_	_	_
+10	развития	развитие	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+11	сейчас	сейчас	ADV	_	Degree=Pos	_	_	_	_
+12	находится	находиться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+13	индустрия	индустрия	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+14	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d005
+# sent_id = 4
+1	На	на	ADP	_	_	_	_	_	_
+2	дискуссиях	дискуссия	NOUN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Plur	_	_	_	_
+3	обсуждали	обсуждать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	_	_	_	_
+4	и	и	PART	_	_	_	_	_	_
+5	переход	переход	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	_	_	_	_
+6	от	от	ADP	_	_	_	_	_	_
+7	пилотов	пилот	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	_	_	_	_
+8	к	к	ADP	_	_	_	_	_	_
+9	промышленной	промышленный	ADJ	_	Case=Dat|Degree=Pos|Gender=Fem|Number=Sing	_	_	_	_
+10	эксплуатации	эксплуатация	NOUN	_	Animacy=Inan|Case=Dat|Gender=Fem|Number=Sing	_	_	_	_
+11	GenAI	genai	PROPN	_	Foreign=Yes	_	_	_	_
+12	,	,	PUNCT	_	_	_	_	_	_
+13	и	и	CCONJ	_	_	_	_	_	_
+14	гибридные	гибридный	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	_	_	_	_
+15	облака	облако	NOUN	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur	_	_	_	_
+16	и	и	CCONJ	_	_	_	_	_	_
+17	новые	новый	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Number=Plur	_	_	_	_
+18	роли	роль	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur	_	_	_	_
+19	разработчиков	разработчик	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	_	_	_	_
+20	как	как	SCONJ	_	_	_	_	_	_
+21	оркестраторов	оркестратор	ADJ	_	Case=Gen|Degree=Pos|Number=Plur	_	_	_	_
+22	агентов	агент	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+23	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d005
+# sent_id = 5
+1	Что	что	PRON	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Sing	_	_	_	_
+2	об	о	ADP	_	_	_	_	_	_
+3	этом	это	PRON	_	Animacy=Inan|Case=Loc|Gender=Neut|Number=Sing	_	_	_	_
+4	думают	думать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+5	спикеры	спикер	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	_	_	_	_
+6	и	и	CCONJ	_	_	_	_	_	_
+7	эксперты	эксперт	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	_	_	_	_
+8	АФЛТ-Системс	афлт-системс	PROPN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	_	_	_	_
+9	,	,	PUNCT	_	_	_	_	_	_
+10	Т-Банка	т-банка	PROPN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+11	,	,	PUNCT	_	_	_	_	_	_
+12	РТ-Информационная	рт-информационный	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	_	_	_	_
+13	безопасность	безопасность	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	_	_	_	_
+14	,	,	PUNCT	_	_	_	_	_	_
+15	Navio	navio	PROPN	_	Foreign=Yes	_	_	_	_
+16	,	,	PUNCT	_	_	_	_	_	_
+17	МТТЕХ	мттех	PROPN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+18	,	,	PUNCT	_	_	_	_	_	_
+19	Familia	familia	PROPN	_	Foreign=Yes	_	_	_	_
+20	,	,	PUNCT	_	_	_	_	_	_
+21	Ventra	ventra	PROPN	_	Foreign=Yes	_	_	_	_
+22	и	и	CCONJ	_	_	_	_	_	_
+23	«	«	PUNCT	_	_	_	_	_	_
+24	Технологии	технология	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur	_	_	_	_
+25	–	–	PUNCT	_	_	_	_	_	_
+26	и	и	CCONJ	_	_	_	_	_	_
+27	точка	точка	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+28	»	»	PUNCT	_	_	_	_	_	_
+29	—	—	PUNCT	_	_	_	_	_	_
+30	читайте	читать	VERB	_	Aspect=Imp|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin|Voice=Act	_	_	_	_
+31	в	в	ADP	_	_	_	_	_	_
+32	материале	материал	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	_	_	_	_
+33	на	на	ADP	_	_	_	_	_	_
+34	Tproger	tproger	PROPN	_	Foreign=Yes	_	_	_	_
+35	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d005
+# sent_id = 6
+1	Читайте	читайте	PROPN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	_	_	_	_
+2	также	также	ADV	_	Degree=Pos	_	_	_	_
+3	в	в	ADP	_	_	_	_	_	_
+4	VK	vk	PROPN	_	Foreign=Yes	_	_	_	_
+5	,	,	PUNCT	_	_	_	_	_	_
+6	Max	max	PROPN	_	Foreign=Yes	_	_	_	_
+7	и	и	CCONJ	_	_	_	_	_	_
+8	Дзен	дзен	PROPN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+
+# doc_id = d006
+# sent_id = 1
+1	Posit	posit	PROPN	_	Foreign=Yes	_	_	_	_
+2	выпустили	выпустить	VERB	_	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	_	_	_	_
+3	ggsql	ggsql	X	_	Foreign=Yes	_	_	_	_
+4	—	—	PUNCT	_	_	_	_	_	_
+5	грамматику	грамматика	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	_	_	_	_
+6	графики	график	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	_	_	_	_
+7	прямо	прямо	ADV	_	Degree=Pos	_	_	_	_
+8	в	в	ADP	_	_	_	_	_	_
+9	SQL	sql	PROPN	_	Foreign=Yes	_	_	_	_
+10	Надоело	надоело	PART	_	_	_	_	_	_
+11	экспортировать	экспортировать	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	_
+12	таблицу	таблица	NOUN	_	Animacy=Inan|Case=Acc|Gender=Fem|Number=Sing	_	_	_	_
+13	→	→	PUNCT	_	_	_	_	_	_
+14	открывать	открывать	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	_
+15	Python	python	X	_	Foreign=Yes	_	_	_	_
+16	→	→	PUNCT	_	_	_	_	_	_
+17	подключать	подключать	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	_
+18	matplotlib	matplotlib	X	_	Foreign=Yes	_	_	_	_
+19	только	только	PART	_	_	_	_	_	_
+20	ради	ради	ADP	_	_	_	_	_	_
+21	одного	один	NUM	_	Case=Gen|Gender=Masc|Number=Sing	_	_	_	_
+22	графика	график	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	_	_	_	_
+23	?	?	PUNCT	_	_	_	_	_	_
+
+# doc_id = d006
+# sent_id = 2
+1	Posit	posit	PROPN	_	Foreign=Yes	_	_	_	_
+2	(	(	PUNCT	_	_	_	_	_	_
+3	бывшая	бывший	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	_	_	_	_
+4	RStudio	rstudio	PROPN	_	Foreign=Yes	_	_	_	_
+5	,	,	PUNCT	_	_	_	_	_	_
+6	поддерживают	поддерживать	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+7	ggplot	ggplot	X	_	Foreign=Yes	_	_	_	_
+8	2	2	NUM	_	_	_	_	_	_
+9	и	и	CCONJ	_	_	_	_	_	_
+10	tidyverse	tidyverse	X	_	Foreign=Yes	_	_	_	_
+11	)	)	PUNCT	_	_	_	_	_	_
+12	выпустили	выпустить	VERB	_	Aspect=Perf|Mood=Ind|Number=Plur|Tense=Past|VerbForm=Fin|Voice=Act	_	_	_	_
+13	альфа-версию	альф-версия	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	_	_	_	_
+14	ggsql	ggsql	X	_	Foreign=Yes	_	_	_	_
+15	—	—	PUNCT	_	_	_	_	_	_
+16	расширения	расширение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+17	SQL	sql	PROPN	_	Foreign=Yes	_	_	_	_
+18	,	,	PUNCT	_	_	_	_	_	_
+19	где	где	ADV	_	Degree=Pos	_	_	_	_
+20	график	график	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+21	описывается	описываться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	_	_	_	_
+22	прямо	прямо	ADV	_	Degree=Pos	_	_	_	_
+23	в	в	ADP	_	_	_	_	_	_
+24	запросе	запрос	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	_	_	_	_
+25	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d006
+# sent_id = 3
+1	Добавляете	добавляете	PROPN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	_	_	_	_
+2	к	к	ADP	_	_	_	_	_	_
+3	SELECT	select	PROPN	_	Foreign=Yes	_	_	_	_
+4	ключевые	ключевой	ADJ	_	Case=Nom|Degree=Pos|Number=Plur	_	_	_	_
+5	слова	слово	NOUN	_	Animacy=Inan|Case=Acc|Gender=Neut|Number=Plur	_	_	_	_
+6	VISUALIZE	visualize	PROPN	_	Foreign=Yes	_	_	_	_
+7	и	и	CCONJ	_	_	_	_	_	_
+8	DRAW	draw	PROPN	_	Foreign=Yes	_	_	_	_
+9	—	—	PUNCT	_	_	_	_	_	_
+10	и	и	CCONJ	_	_	_	_	_	_
+11	таблица	таблица	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+12	сразу	сразу	ADV	_	Degree=Pos	_	_	_	_
+13	превращается	превращаться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+14	в	в	ADP	_	_	_	_	_	_
+15	scatter	scatter	X	_	Foreign=Yes	_	_	_	_
+16	,	,	PUNCT	_	_	_	_	_	_
+17	гистограмму	гистограмма	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	_	_	_	_
+18	или	или	CCONJ	_	_	_	_	_	_
+19	boxplot	boxplot	X	_	Foreign=Yes	_	_	_	_
+20	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d006
+# sent_id = 4
+1	Никакого	никакой	DET	_	Case=Gen|Gender=Masc|Number=Sing	_	_	_	_
+2	промежуточного	промежуточный	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	_	_	_	_
+3	датафрейма	датафрейм	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	_	_	_	_
+4	,	,	PUNCT	_	_	_	_	_	_
+5	никакого	никакой	DET	_	Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+6	переключения	переключение	NOUN	_	Animacy=Inan|Case=Gen|Gender=Neut|Number=Sing	_	_	_	_
+7	инструментов	инструмент	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	_	_	_	_
+8	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d006
+# sent_id = 5
+1	В	в	ADP	_	_	_	_	_	_
+2	основе	основа	NOUN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	_	_	_	_
+3	—	—	PUNCT	_	_	_	_	_	_
+4	«	«	PUNCT	_	_	_	_	_	_
+5	грамматика	грамматика	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+6	графики	график	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	_	_	_	_
+7	»	»	PUNCT	_	_	_	_	_	_
+8	:	:	PUNCT	_	_	_	_	_	_
+9	концепция	концепция	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+10	,	,	PUNCT	_	_	_	_	_	_
+11	где	где	ADV	_	Degree=Pos	_	_	_	_
+12	любой	любой	DET	_	Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+13	график	график	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+14	собирается	собираться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+15	из	из	ADP	_	_	_	_	_	_
+16	модульных	модульный	ADJ	_	Case=Gen|Degree=Pos|Number=Plur	_	_	_	_
+17	частей	часть	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur	_	_	_	_
+18	(	(	PUNCT	_	_	_	_	_	_
+19	данные	данные	NOUN	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Plur	_	_	_	_
+20	,	,	PUNCT	_	_	_	_	_	_
+21	оси	ось	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Plur	_	_	_	_
+22	,	,	PUNCT	_	_	_	_	_	_
+23	геометрия	геометрия	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+24	,	,	PUNCT	_	_	_	_	_	_
+25	шкалы	шкала	NOUN	_	Animacy=Inan|Case=Gen|Gender=Fem|Number=Sing	_	_	_	_
+26	)	)	PUNCT	_	_	_	_	_	_
+27	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d006
+# sent_id = 6
+1	Именно	именно	PART	_	_	_	_	_	_
+2	на	на	ADP	_	_	_	_	_	_
+3	ней	она	PRON	_	Case=Loc|Gender=Fem|Number=Sing|Person=3	_	_	_	_
+4	построен	построить	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass	_	_	_	_
+5	ggplot	ggplot	X	_	Foreign=Yes	_	_	_	_
+6	2	2	NUM	_	_	_	_	_	_
+7	,	,	PUNCT	_	_	_	_	_	_
+8	ставший	стать	VERB	_	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	_	_	_	_
+9	стандартом	стандарт	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	_	_	_	_
+10	в	в	ADP	_	_	_	_	_	_
+11	R	r	NOUN	_	_	_	_	_	_
+12	.	.	PUNCT	_	_	_	_	_	_
+13	Теперь	теперь	ADV	_	Degree=Pos	_	_	_	_
+14	тот	тот	DET	_	Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+15	же	же	PART	_	_	_	_	_	_
+16	подход	подход	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+17	—	—	PUNCT	_	_	_	_	_	_
+18	в	в	ADP	_	_	_	_	_	_
+19	SQL	sql	PROPN	_	Foreign=Yes	_	_	_	_
+20	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d006
+# sent_id = 7
+1	В	в	ADP	_	_	_	_	_	_
+2	планах	план	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	_	_	_	_
+3	:	:	PUNCT	_	_	_	_	_	_
+4	Rust-рендерер	rust-рендерер	PROPN	_	Foreign=Yes	_	_	_	_
+5	,	,	PUNCT	_	_	_	_	_	_
+6	интерактивность	интерактивность	NOUN	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	_	_	_	_
+7	и	и	CCONJ	_	_	_	_	_	_
+8	поддержка	поддержка	NOUN	_	Animacy=Inan|Case=Nom|Gender=Fem|Number=Sing	_	_	_	_
+9	LSP	lsp	PROPN	_	Foreign=Yes	_	_	_	_
+10	(	(	PUNCT	_	_	_	_	_	_
+11	автодополнение	автодополнение	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_
+12	в	в	ADP	_	_	_	_	_	_
+13	IDE	ide	PROPN	_	Foreign=Yes	_	_	_	_
+14	)	)	PUNCT	_	_	_	_	_	_
+15	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d006
+# sent_id = 8
+1	Как	как	ADV	_	Degree=Pos	_	_	_	_
+2	это	это	PRON	_	Animacy=Inan|Case=Nom|Gender=Neut|Number=Sing	_	_	_	_
+3	работает	работать	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+4	—	—	PUNCT	_	_	_	_	_	_
+5	читайте	читать	VERB	_	Aspect=Imp|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin|Voice=Act	_	_	_	_
+6	на	на	ADP	_	_	_	_	_	_
+7	Tproger	tproger	PROPN	_	Foreign=Yes	_	_	_	_
+8	—	—	PUNCT	_	_	_	_	_	_
+9	и	и	CCONJ	_	_	_	_	_	_
+10	,	,	PUNCT	_	_	_	_	_	_
+11	кажется	казаться	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	_	_	_	_
+12	,	,	PUNCT	_	_	_	_	_	_
+13	скоро	скоро	ADV	_	Degree=Pos	_	_	_	_
+14	аналитику	аналитик	NOUN	_	Animacy=Anim|Case=Dat|Gender=Masc|Number=Sing	_	_	_	_
+15	незачем	незачем	ADV	_	Degree=Pos	_	_	_	_
+16	будет	быть	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	_	_	_	_
+17	выходить	выходить	VERB	_	Aspect=Imp|VerbForm=Inf|Voice=Act	_	_	_	_
+18	из	из	ADP	_	_	_	_	_	_
+19	SQL-клиента	sql-клиент	PROPN	_	Foreign=Yes	_	_	_	_
+20	вообще	вообще	ADV	_	Degree=Pos	_	_	_	_
+21	.	.	PUNCT	_	_	_	_	_	_
+
+# doc_id = d006
+# sent_id = 9
+1	Читайте	читайте	PROPN	_	Animacy=Inan|Case=Loc|Gender=Fem|Number=Sing	_	_	_	_
+2	также	также	ADV	_	Degree=Pos	_	_	_	_
+3	в	в	ADP	_	_	_	_	_	_
+4	VK	vk	PROPN	_	Foreign=Yes	_	_	_	_
+5	,	,	PUNCT	_	_	_	_	_	_
+6	Max	max	PROPN	_	Foreign=Yes	_	_	_	_
+7	и	и	CCONJ	_	_	_	_	_	_
+8	Дзен	дзен	PROPN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	_	_	_	_

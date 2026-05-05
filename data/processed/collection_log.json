@@ -1,0 +1,64 @@
+{
+  "selection_protocol": "data/raw/source_candidates.csv",
+  "period": {
+    "start": "2026-03-01",
+    "end": "2026-05-05"
+  },
+  "max_items": 60,
+  "min_total_tokens": 5000,
+  "base_source_quota": 10,
+  "reserve_rule": "после базовой квоты оставшиеся места заполняются самыми длинными подходящими постами из принятых источников",
+  "post_filters": {
+    "min_post_tokens": 25,
+    "min_cyrillic_ratio": 0.45,
+    "topic_control": "тематика контролируется на уровне источников через source_candidates.csv"
+  },
+  "sources": [
+    {
+      "channel": "tproger_official",
+      "fetched_posts": 20,
+      "eligible_posts": 19,
+      "selected_posts": 10,
+      "selected_tokens": 1770,
+      "candidate_reason": "Русскоязычный канал о программировании, ИИ, инструментах разработки и IT-рынке"
+    },
+    {
+      "channel": "habr_com",
+      "fetched_posts": 20,
+      "eligible_posts": 20,
+      "selected_posts": 10,
+      "selected_tokens": 1067,
+      "candidate_reason": "Русскоязычная технологическая повестка, инженерные тексты, новости ИИ и инфраструктуры"
+    },
+    {
+      "channel": "vcnews",
+      "fetched_posts": 14,
+      "eligible_posts": 14,
+      "selected_posts": 10,
+      "selected_tokens": 597,
+      "candidate_reason": "Русскоязычные посты о цифровой экономике, платформах, интернете и технологиях"
+    },
+    {
+      "channel": "rozetked",
+      "fetched_posts": 18,
+      "eligible_posts": 18,
+      "selected_posts": 10,
+      "selected_tokens": 980,
+      "candidate_reason": "Русскоязычные посты о гаджетах, интернете, цифровой политике и пользовательских сервисах"
+    },
+    {
+      "channel": "lentachold",
+      "fetched_posts": 14,
+      "eligible_posts": 10,
+      "selected_posts": 10,
+      "selected_tokens": 565,
+      "candidate_reason": "Русскоязычные публичные посты; выбран как контрастный соцсетевой новостной стиль с интернет/технологическими темами"
+    }
+  ],
+  "reserve_selected_by_source": {
+    "tproger_official": 6,
+    "habr_com": 4
+  },
+  "selected_documents": 60,
+  "selected_raw_tokens": 6085
+}

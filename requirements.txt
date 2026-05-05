@@ -1,0 +1,4 @@
+natasha==1.6.0
+razdel==0.5.0
+setuptools<81
+beautifulsoup4
